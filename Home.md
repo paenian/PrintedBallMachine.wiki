@@ -12,10 +12,10 @@ The Printed Ball Machine is designed in [OpenSCAD](http://www.openscad.org/), th
  * [home depot](https://www.homedepot.com/p/Triton-1-4-in-x-1-8-in-Heavy-Duty-Brown-Pegboard-Wall-Organizer-Set-of-4-TPB-4BR/205196091)
 * 5/8" Steel Ball Bearings - I get mine from McMaster Carr, but anything'll work.
 * Pololu plastic gear motors - I standardized on this motor because it fits nicely in a 1" space, has a right-angle drive and decent torque, plus runs off 5v easily.
- * [Pololu Plastic Gearmotor](https://www.pololu.com/product/1120)
- * You can get less-geared versions for faster motors, too.
+  * [Pololu Plastic Gearmotor](https://www.pololu.com/product/1120)
+  ** You can get less-geared versions for faster motors, too.
 * USB Charger and Cables
- * The motors are nominally 6v, but run fine (a little slower) at 5v - so we cut up old or cheap USB cables to power them.
+ ** The motors are nominally 6v, but run fine (a little slower) at 5v - so we cut up old or cheap USB cables to power them.
  * You can also buy USB splitters, to minimize the number of chargers needed - two motors per amp is safe, in practice 4 seems to work fine.
  * M3x12mm flat-head screws - two to hold each motor on.
  * 12" x 3/8" wooden dowels - to make a single-module with ball recirculation.
